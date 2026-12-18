@@ -56,11 +56,47 @@ footer{padding:27px 0;text-align:center;color:#8090a1;background:#060a11;border-
 @media(max-width:650px){.topinner{padding:7px 0}.topinfo{gap:6px;flex-direction:column}.social-mini{display:none}.nav{height:68px}.menu-btn{display:block}.links{display:none;position:absolute;top:68px;right:4%;left:4%;padding:16px;background:#09111cf7;border:1px solid var(--line);border-radius:15px;flex-direction:column;align-items:stretch;gap:5px;box-shadow:0 20px 40px #0009}.links.open{display:flex}.links a{padding:9px 5px}.nav-cta{display:none}.brandname{font-size:17px}.brandmark{width:42px;height:42px}.hero{min-height:auto}.hero-grid{padding:62px 0 52px}.hero-copy p{font-size:15px}.hero-actions .btn{width:100%}.hero-visual{min-height:270px}.visual-frame{height:260px;width:96%}.floating-chip{font-size:10px;padding:8px 10px}.chip-one{left:0}.chip-two{right:0}.section{padding:65px 0}.services{gap:10px}.service{padding:18px 14px;min-height:205px}.service h3{font-size:15px}.service p{font-size:12px}.features{gap:9px}.feature{padding:12px}.gallery-grid{grid-template-columns:repeat(2,1fr);gap:10px}.gallery-slot{border-radius:14px}.contact-card,.map-card{padding:20px}.phone strong{font-size:16px}}
 @media(max-width:380px){.services,.gallery-grid{grid-template-columns:1fr}.hero-actions .btn{font-size:13px}.brandname{font-size:15px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal,.reveal-left{opacity:1;transform:none}}
+
+/* Account experience */
+.account-trigger{display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border:1px solid #d8b36a88;border-radius:999px;background:#ffffff09;color:var(--gold2);font-weight:800;cursor:pointer;transition:.25s}
+.account-trigger:hover{background:#d8b36a1c;transform:translateY(-2px)}
+.account-trigger img,.profile-avatar{width:30px;height:30px;border-radius:50%;object-fit:cover;border:1px solid var(--gold)}
+.account-modal{position:fixed;inset:0;z-index:200;display:none;place-items:center;padding:18px;background:#02060dcc;backdrop-filter:blur(9px)}.account-modal.open{display:grid}
+.account-panel{width:min(440px,100%);background:linear-gradient(145deg,#17283a,#0a1421);border:1px solid #d8b36a66;border-radius:24px;padding:27px;box-shadow:0 30px 90px #000b;position:relative;text-align:center}
+.account-close{position:absolute;top:12px;left:14px;border:0;background:#ffffff12;color:white;border-radius:10px;padding:5px 11px;font-size:20px;cursor:pointer}
+.account-panel h2{font-size:25px;margin:12px 0 5px}.account-panel p{color:var(--muted);font-size:13px;margin:6px 0 18px}
+.google-login{width:100%;display:flex;justify-content:center;align-items:center;gap:11px;padding:13px;border-radius:13px;border:1px solid #ffffff30;background:#fff;color:#202124;font-weight:800;cursor:pointer;transition:.2s}.google-login:hover{transform:translateY(-2px);box-shadow:0 9px 24px #0005}.google-g{font:900 20px Arial;color:#4285f4}
+.profile-avatar{width:88px;height:88px;margin:8px auto;border-width:2px}.profile-details{background:#ffffff09;border:1px solid var(--line);border-radius:14px;padding:13px;margin:15px 0;text-align:right}.profile-details span{display:block;color:var(--muted);font-size:11px}.profile-details strong{display:block;direction:ltr;text-align:right;overflow-wrap:anywhere;font-size:14px}
+.account-status{min-height:20px;color:var(--gold2);font-size:12px;margin:10px 0}.account-secondary{background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:12px;padding:10px 18px;cursor:pointer}
+@media(max-width:850px){.account-trigger{margin-inline-start:auto;padding:7px 10px;font-size:12px}.nav{gap:9px}.account-trigger .account-label{display:none}}
+
+
+/* Reliable account button visibility on desktop and mobile */
+#accountTrigger{
+  display:inline-flex !important;
+  visibility:visible !important;
+  opacity:1 !important;
+  position:relative;
+  z-index:60;
+  flex:0 0 auto;
+  min-width:44px;
+  min-height:42px;
+  white-space:nowrap;
+}
+#accountTriggerContent{display:inline-flex;align-items:center;justify-content:center;min-width:20px}
+@media(max-width:650px){
+  .nav{display:flex;flex-wrap:nowrap;gap:8px}
+  .brand{flex:0 1 auto;min-width:0}
+  .menu-btn{flex:0 0 auto}
+  #accountTrigger{margin-inline-start:auto;padding:7px 10px;font-size:12px}
+  #accountTrigger .account-label{display:inline !important}
+}
+
 </style></head>
 <body>
 <div class="scroll-progress" id="scrollProgress"></div><canvas id="particles" aria-hidden="true"></canvas><div class="ambient one"></div><div class="ambient two"></div>
 <div class="topbar"><div class="container topinner"><div class="topinfo"><span><b>⌖</b> كفر الجزار – بنها – القليوبية</span><span><b>◷</b> تواصل معنا للاستفسار عن مواعيد العمل</span></div><div class="social-mini"><a href="https://www.facebook.com/share/1JQJAUWhXb/" target="_blank" rel="noopener">FACEBOOK</a><a href="https://www.tiktok.com/@elmasry_glass_sunroof" target="_blank" rel="noopener">TIKTOK</a><a href="https://www.instagram.com/elmasry_glass4/" target="_blank" rel="noopener">INSTAGRAM</a></div></div></div>
-<header><div class="container nav"><a class="brand" href="#home" aria-label="ELMASRY AUTO GLASS"><div class="brandmark">E</div><div class="brandname">ELMASRY<small>AUTO GLASS & SUNROOF</small></div></a><button class="menu-btn" id="menuBtn" aria-label="فتح القائمة" aria-expanded="false">☰</button><nav class="links" id="navLinks"><a href="#home">الرئيسية</a><a href="#services">خدماتنا</a><a href="#about">عن المركز</a><a href="#gallery">معرض الأعمال</a><a href="#contact">تواصل معنا</a></nav><a class="nav-cta" href="https://wa.me/201024828939" target="_blank" rel="noopener">اطلب استفسارك ↗</a></div></header>
+<header><div class="container nav"><a class="brand" href="#home" aria-label="ELMASRY AUTO GLASS"><div class="brandmark">E</div><div class="brandname">ELMASRY<small>AUTO GLASS & SUNROOF</small></div></a><button class="menu-btn" id="menuBtn" aria-label="فتح القائمة" aria-expanded="false">☰</button><nav class="links" id="navLinks"><a href="#home">الرئيسية</a><a href="#services">خدماتنا</a><a href="#about">عن المركز</a><a href="#gallery">معرض الأعمال</a><a href="#contact">تواصل معنا</a></nav><a class="nav-cta" href="https://wa.me/201024828939" target="_blank" rel="noopener">اطلب استفسارك ↗</a><button class="account-trigger" id="accountTrigger" type="button"><span id="accountTriggerContent">👤</span><span class="account-label">حسابي</span></button></div></header>
 <main>
 <section class="hero" id="home"><div class="container hero-grid"><div class="hero-copy reveal"><div class="eyebrow">AUTO GLASS • SUNROOF SPECIALISTS</div><h1>ELMASRY <span>AUTO GLASS</span></h1><p>زجاج السيارات وفتحات السقف — خدمات تركيب وتغيير وإصلاح باهتمام بالتفاصيل وجودة التنفيذ.</p><div class="hero-actions"><a class="btn" href="https://wa.me/201024828939" target="_blank" rel="noopener">تواصل معنا عبر واتساب ↗</a><a class="btn btn-ghost" href="#services">اكتشف خدماتنا ↓</a></div><div class="hero-note"><i class="pulse-dot"></i> متخصصون في زجاج السيارات وفتحات السقف</div></div>
 <div class="hero-visual reveal-left"><div class="visual-frame"><div class="visual-grid"></div><div class="orbit"></div><div class="car-shape"></div><div class="glass-label">AUTO GLASS / PANORAMIC ROOF</div></div><div class="floating-chip chip-one"><strong>ELMASRY</strong> AUTO GLASS</div><div class="floating-chip chip-two"><strong>PREMIUM</strong> GLASS CARE</div></div></div></section>
@@ -69,8 +105,75 @@ footer{padding:27px 0;text-align:center;color:#8090a1;background:#060a11;border-
 <section class="section about" id="about"><div class="container about-grid"><div class="about-copy reveal"><div class="eyebrow">ABOUT ELMASRY</div><h2>عن مركز المصري</h2><p>مركز المصري متخصص في زجاج السيارات وفتحات السقف، ويقدم خدمات الزجاج الأمامي والخلفي والجانبي، إلى جانب إصلاح وتغيير فتحات السقف والبانوراما.</p><p>نرحب باستفساراتكم لمساعدتكم في معرفة الخدمة المناسبة لسيارتكم.</p><div class="features"><div class="feature"><b>خدمات متخصصة</b><span>زجاج سيارات وفتحات سقف</span></div><div class="feature"><b>تواصل مباشر</b><span>استفسر قبل زيارة المركز</span></div><div class="feature"><b>موقع واضح</b><span>كفر الجزار – بنها</span></div><div class="feature"><b>معرض أعمال</b><span>صور حقيقية ستضاف قريبًا</span></div></div></div><div class="about-visual reveal-left"><div><strong>ELMASRY</strong><span>AUTO GLASS & SUNROOF</span><p>كفر الجزار • بنها • القليوبية</p></div></div></div></section>
 <section class="section" id="gallery"><div class="container"><div class="section-head reveal"><div class="eyebrow">OUR WORK</div><h2>معرض الأعمال</h2><p>مساحات جاهزة لعرض صور أعمال المركز الحقيقية عند إضافتها.</p></div><div class="gallery-grid"><div class="gallery-slot reveal delay-1"><b>＋</b>صورة زجاج أمامي<small>سيتم إضافة صورة حقيقية</small></div><div class="gallery-slot reveal delay-2"><b>＋</b>صورة زجاج جانبي<small>سيتم إضافة صورة حقيقية</small></div><div class="gallery-slot reveal delay-3"><b>＋</b>صورة زجاج خلفي<small>سيتم إضافة صورة حقيقية</small></div><div class="gallery-slot reveal delay-1"><b>＋</b>فتحة سقف عادية<small>سيتم إضافة صورة حقيقية</small></div><div class="gallery-slot reveal delay-2"><b>＋</b>فتحة سقف بانوراما<small>سيتم إضافة صورة حقيقية</small></div><div class="gallery-slot reveal delay-3"><b>＋</b>من داخل المركز<small>سيتم إضافة صورة حقيقية</small></div></div><div class="gallery-note">هذه خانات مؤقتة وليست صورًا لأعمال منفذة.</div></div></section>
 <section class="section contact" id="contact"><div class="container"><div class="section-head reveal"><div class="eyebrow">GET IN TOUCH</div><h2>تواصل معنا</h2><p>يسعدنا استقبال استفساراتكم عن زجاج السيارات وفتحات السقف.</p></div><div class="contact-grid"><div class="contact-card reveal"><h3>اتصل بنا أو راسلنا</h3><a class="phone" href="tel:01024828939"><strong>01024828939</strong><span>اتصال مباشر</span></a><a class="phone" href="tel:01003750289"><strong>01003750289</strong><span>اتصال مباشر</span></a><div class="contact-social"><a href="https://wa.me/201024828939" target="_blank" rel="noopener">WHATSAPP 1</a><a href="https://wa.me/201003750289" target="_blank" rel="noopener">WHATSAPP 2</a><a href="https://www.facebook.com/share/1JQJAUWhXb/" target="_blank" rel="noopener">FACEBOOK</a><a href="https://www.tiktok.com/@elmasry_glass_sunroof" target="_blank" rel="noopener">TIKTOK</a><a href="https://www.instagram.com/elmasry_glass4/" target="_blank" rel="noopener">INSTAGRAM</a></div></div><div class="map-card reveal-left"><div class="map-pin">⌖</div><h3>زورونا في مركز المصري</h3><p>كفر الجزار – بنها – محافظة القليوبية</p><a class="btn" href="https://maps.app.goo.gl/odvPRZtRc6gXEGUQ9?g_st=ac" target="_blank" rel="noopener">افتح الموقع على Google Maps ↗</a></div></div></div></section>
-</main><footer><div class="container">© <span id="year"></span> ELMASRY AUTO GLASS — جميع الحقوق محفوظة</div></footer><a class="float-wa" href="https://wa.me/201024828939" target="_blank" rel="noopener">واتساب ↗</a>
+</main>
+<div class="account-modal" id="accountModal" role="dialog" aria-modal="true" aria-labelledby="accountTitle">
+ <div class="account-panel">
+  <button class="account-close" id="accountClose" type="button" aria-label="إغلاق">×</button>
+  <div class="eyebrow" style="justify-content:center">ELMASRY ACCOUNT</div>
+  <div id="signedOutView"><h2 id="accountTitle">حسابك في المصري</h2><p>سجّل دخولك بحساب Google لإنشاء حسابك الشخصي أو فتحه.</p><button class="google-login" id="googleLogin" type="button"><span class="google-g">G</span> المتابعة باستخدام Google</button></div>
+  <div id="signedInView" hidden><img class="profile-avatar" id="profileAvatar" alt="صورة الحساب"><h2 id="profileName">حسابي</h2><p>أهلاً بك في حسابك الشخصي لدى ELMASRY AUTO GLASS</p><div class="profile-details"><span>البريد الإلكتروني</span><strong id="profileEmail"></strong></div><div class="profile-details"><span>معرّف الحساب</span><strong id="profileId"></strong></div><button class="account-secondary" id="googleLogout" type="button">تسجيل الخروج</button></div>
+  <div class="account-status" id="accountStatus" aria-live="polite"></div>
+ </div>
+</div>
+<footer><div class="container">© <span id="year"></span> ELMASRY AUTO GLASS — جميع الحقوق محفوظة</div></footer><a class="float-wa" href="https://wa.me/201024828939" target="_blank" rel="noopener">واتساب ↗</a>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
+// Add the Supabase project URL and public anon/publishable key below. Never add service_role or Client Secret.
+const SUPABASE_URL = "https://hbvreepufwobwmndblon.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_OD_AZWPC3FhyfSG6tydKfg_xJbTgJJx";
+let supabaseClient = null;
+if (window.supabase && SUPABASE_URL.startsWith("https://") && !SUPABASE_URL.includes("YOUR_") && !SUPABASE_ANON_KEY.includes("YOUR_")) {
+  supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+}
+const accountModal=document.getElementById("accountModal"), accountStatus=document.getElementById("accountStatus");
+const signedOutView=document.getElementById("signedOutView"), signedInView=document.getElementById("signedInView");
+function showAccountModal(){accountModal.classList.add("open");document.body.style.overflow="hidden"}
+function hideAccountModal(){accountModal.classList.remove("open");document.body.style.overflow=""}
+document.getElementById("accountTrigger").addEventListener("click",showAccountModal);
+document.getElementById("accountClose").addEventListener("click",hideAccountModal);
+accountModal.addEventListener("click",e=>{if(e.target===accountModal)hideAccountModal()});
+function renderAccount(user){
+  const trigger=document.getElementById("accountTriggerContent");
+  if(user){
+    const meta=user.user_metadata||{};
+    const name=meta.full_name||meta.name||meta.user_name||user.email||"حسابي";
+    const avatar=meta.avatar_url||meta.picture||meta.photo_url||"";
+    signedOutView.hidden=true; signedInView.hidden=false;
+    document.getElementById("profileName").textContent=name;
+    document.getElementById("profileEmail").textContent=user.email||"—";
+    document.getElementById("profileId").textContent=user.id;
+    const img=document.getElementById("profileAvatar");
+    if(avatar){img.src=avatar;img.hidden=false;}else{img.removeAttribute("src");img.hidden=true;}
+    trigger.innerHTML=avatar?'<img src="'+avatar.replace(/"/g,"&quot;")+'" alt="صورة حسابك">':"👤";
+  }else{
+    signedOutView.hidden=false; signedInView.hidden=true;
+    trigger.textContent="👤";
+  }
+}
+
+document.getElementById("googleLogin").addEventListener("click",async()=>{
+  if(!supabaseClient){accountStatus.textContent="تعذر الاتصال بإعدادات Supabase. راجع رابط المشروع والمفتاح العام.";return;}
+  accountStatus.textContent="جاري تحويلك إلى Google…";
+  const {error}=await supabaseClient.auth.signInWithOAuth({provider:"google",options:{redirectTo:window.location.origin+window.location.pathname}});
+  if(error)accountStatus.textContent="تعذر تسجيل الدخول: "+error.message;
+});
+document.getElementById("googleLogout").addEventListener("click",async()=>{
+  if(!supabaseClient)return;
+  const {error}=await supabaseClient.auth.signOut();
+  accountStatus.textContent=error?"تعذر تسجيل الخروج: "+error.message:"تم تسجيل الخروج بنجاح.";
+  if(!error){renderAccount(null);hideAccountModal();}
+});
+if(supabaseClient){
+  supabaseClient.auth.onAuthStateChange((event,session)=>{
+    renderAccount(session?.user||null);
+    if(event==="SIGNED_IN" && session?.user){accountStatus.textContent="تم تسجيل الدخول بنجاح.";showAccountModal();}
+    if(event==="SIGNED_OUT"){accountStatus.textContent="تم تسجيل الخروج.";}
+  });
+  supabaseClient.auth.getSession().then(({data,error})=>{
+    if(error){accountStatus.textContent="تعذر استعادة جلسة الحساب: "+error.message;return;}
+    renderAccount(data.session?.user||null);
+  }).catch(err=>{accountStatus.textContent="حدث خطأ أثناء تحميل الحساب: "+err.message;});
+}else{renderAccount(null);accountStatus.textContent="تعذر تهيئة الاتصال بـ Supabase. تأكد من تحميل المكتبة وصحة المفتاح العام.";}
 document.getElementById('year').textContent=new Date().getFullYear();
 const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
 menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'×':'☰'});
